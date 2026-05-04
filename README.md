@@ -5,12 +5,6 @@
 
 Hello there! 👋 Welcome to my GitHub profile. I'm Saleamlak Wendmnew, a passionate developer who loves to code and build amazing things. I'm enthusiastic about open-source projects, and you can find some of my work here on GitHub.
 
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=saleamlakw&show_icons=true&theme=radical)
-
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=saleamlakw&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 
 ## 📫 How to Reach Me
 
