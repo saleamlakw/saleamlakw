@@ -10,8 +10,7 @@ Hello there! 👋 Welcome to my GitHub profile. I'm Saleamlak Wendmnew, a passio
 
 You can connect with me on different platforms:
 
-- [Portfolio](saleamlak.com)
-- [Email](wendmnewsaleamlak@gmail.com)
+- [Portfolio](https://saleamlak.com)
 - [Linkedin](https://linkedin.com/in/saleamlak-wendmnew)
 - [LeetCode](https://leetcode.com/u/wendmnewsaleamlak/)
 
